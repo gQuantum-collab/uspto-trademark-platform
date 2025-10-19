@@ -1,0 +1,30 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "env": {
+    "NEXT_PUBLIC_APP_URL": "@next_public_app_url",
+    "OKTA_CLIENT_SECRET": "@okta_client_secret",
+    "REDIS_URL": "@redis_url",
+    "REDIS_PASSWORD": "@redis_password",
+    "GOOGLE_CLOUD_PROJECT_ID": "@google_cloud_project_id",
+    "GOOGLE_APPLICATION_CREDENTIALS": "@google_application_credentials",
+    "USPTO_API_KEY": "@uspto_api_key",
+    "DATABASE_URL": "@database_url",
+    "SLACK_BOT_TOKEN": "@slack_bot_token",
+    "LINEAR_API_KEY": "@linear_api_key",
+    "NOTION_API_KEY": "@notion_api_key"
+  },
+  "build": {
+    "env": {
+      "NEXT_TELEMETRY_DISABLED": "1"
+    }
+  },
+  "functions": {
+    "app/api/**/*.ts": {
+      "maxDuration": 30
+    }
+  }
+}
